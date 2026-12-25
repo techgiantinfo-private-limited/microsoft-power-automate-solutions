@@ -1,0 +1,33 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#f4f8fc", pad="0.30", nodesep="0.42", ranksep="0.66", splines=polyline, fontname="DejaVu Sans", fontsize=20, labelloc=t, labeljust=l, dpi=135];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#bed4eb", fillcolor="#ffffff", fontcolor="#112c49", margin="0.22,0.14", penwidth=1.2];
+edge [color="#527496", fontcolor="#335573", fontname="DejaVu Sans", fontsize=10, arrowsize=0.7, penwidth=1.2];
+
+graph [label="TECHGIANTINFO  |  Document review and compliance
+Conceptual cloud-flow design"];
+request [label="Document + metadata
+Submit numbered version",fillcolor="#e5efff"];
+validate [label="Validate owner, category,
+version and expiry",fillcolor="#07599b",color="#07599b",fontcolor="white"];
+review [label="Category-based
+sequential reviewers"];
+approved [label="Current version
+approved",fillcolor="#e4f7f6"];
+revision [label="Rejected / invalid
+Revision or review",fillcolor="#fde8e7"];
+schedule [label="Scheduled expiry check
+Current status only"];
+renew [label="Renewal reminder
+Once per approved version",fillcolor="#fff1d8"];
+expire [label="Expired
+Manual review",fillcolor="#fde8e7"];
+request -> validate;
+validate -> review [label="Valid"];
+validate -> revision [label="Invalid"];
+review -> revision [label="Reject"];
+review -> approved [label="All approve"];
+review -> schedule [label="While pending"];
+approved -> schedule;
+schedule -> renew [label="Approved + notice window"];
+schedule -> expire [label="Expiry reached"];
+}

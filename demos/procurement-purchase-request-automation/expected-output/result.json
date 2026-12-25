@@ -1,0 +1,186 @@
+{
+  "audit": [
+    {
+      "case_id": "PR-101",
+      "date": "2027-01-04",
+      "effects": [
+        "approval_requested:ops-manager"
+      ],
+      "event_id": "PR-01",
+      "result": "accepted",
+      "type": "submit"
+    },
+    {
+      "case_id": "PR-101",
+      "code": "DUPLICATE_EVENT",
+      "date": "2027-01-04",
+      "event_id": "PR-01",
+      "result": "ignored",
+      "type": "submit"
+    },
+    {
+      "case_id": "PR-102",
+      "date": "2027-01-04",
+      "effects": [
+        "approval_requested:ops-manager"
+      ],
+      "event_id": "PR-02",
+      "result": "accepted",
+      "type": "submit"
+    },
+    {
+      "case_id": "PR-101",
+      "date": "2027-01-05",
+      "effects": [
+        "approval_requested:finance-controller"
+      ],
+      "event_id": "PR-03",
+      "result": "accepted",
+      "type": "decide"
+    },
+    {
+      "case_id": "PR-102",
+      "date": "2027-01-05",
+      "effects": [
+        "approval_requested:finance-controller"
+      ],
+      "event_id": "PR-04",
+      "result": "accepted",
+      "type": "decide"
+    },
+    {
+      "case_id": "PR-101",
+      "date": "2027-01-06",
+      "effects": [
+        "approval_requested:executive-reviewer"
+      ],
+      "event_id": "PR-05",
+      "result": "accepted",
+      "type": "decide"
+    },
+    {
+      "case_id": "PR-101",
+      "date": "2027-01-06",
+      "effects": [
+        "budget_reserved",
+        "procurement_handoff_required"
+      ],
+      "event_id": "PR-06",
+      "result": "accepted",
+      "type": "decide"
+    },
+    {
+      "case_id": "PR-102",
+      "date": "2027-01-07",
+      "effects": [
+        "budget_conflict_manual_review"
+      ],
+      "event_id": "PR-07",
+      "result": "accepted",
+      "type": "decide"
+    },
+    {
+      "case_id": "PR-103",
+      "date": "2027-01-08",
+      "effects": [
+        "approval_requested:finance-manager"
+      ],
+      "event_id": "PR-08",
+      "result": "accepted",
+      "type": "submit"
+    },
+    {
+      "case_id": "PR-103",
+      "date": "2027-01-08",
+      "effects": [
+        "request_rejected"
+      ],
+      "event_id": "PR-09",
+      "result": "accepted",
+      "type": "decide"
+    }
+  ],
+  "state": {
+    "cases": {
+      "PR-101": {
+        "amount_cents": 550000,
+        "currency": "USD",
+        "department": "operations",
+        "history": [
+          {
+            "actor": "ops-manager",
+            "date": "2027-01-05",
+            "decision": "approve"
+          },
+          {
+            "actor": "finance-controller",
+            "date": "2027-01-06",
+            "decision": "approve"
+          },
+          {
+            "actor": "executive-reviewer",
+            "date": "2027-01-06",
+            "decision": "approve"
+          }
+        ],
+        "requester": "requester-01",
+        "reserved_cents": 550000,
+        "stage_index": 3,
+        "stages": [
+          "ops-manager",
+          "finance-controller",
+          "executive-reviewer"
+        ],
+        "status": "approved"
+      },
+      "PR-102": {
+        "amount_cents": 400000,
+        "currency": "USD",
+        "department": "operations",
+        "history": [
+          {
+            "actor": "ops-manager",
+            "date": "2027-01-05",
+            "decision": "approve"
+          },
+          {
+            "actor": "finance-controller",
+            "date": "2027-01-07",
+            "decision": "approve"
+          }
+        ],
+        "requester": "requester-02",
+        "reserved_cents": 0,
+        "stage_index": 2,
+        "stages": [
+          "ops-manager",
+          "finance-controller"
+        ],
+        "status": "budget_review"
+      },
+      "PR-103": {
+        "amount_cents": 50000,
+        "currency": "USD",
+        "department": "finance",
+        "history": [
+          {
+            "actor": "finance-manager",
+            "date": "2027-01-08",
+            "decision": "reject"
+          }
+        ],
+        "requester": "requester-03",
+        "reserved_cents": 0,
+        "stage_index": 0,
+        "stages": [
+          "finance-manager"
+        ],
+        "status": "rejected"
+      }
+    },
+    "remaining_budget_cents": {
+      "finance": 500000,
+      "operations": 350000
+    }
+  }
+}

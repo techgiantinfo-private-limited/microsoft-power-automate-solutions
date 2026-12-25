@@ -1,0 +1,122 @@
+{
+  "audit": [
+    {
+      "case_id": "EMP-REQ-01",
+      "date": "2027-01-04",
+      "effects": [
+        "employee_record_created",
+        "task_assigned:hr-record",
+        "task_assigned:it-access",
+        "task_assigned:ops-orientation"
+      ],
+      "event_id": "ON-01",
+      "result": "accepted",
+      "type": "submit"
+    },
+    {
+      "case_id": "EMP-REQ-01",
+      "code": "DUPLICATE_EVENT",
+      "date": "2027-01-04",
+      "event_id": "ON-01",
+      "result": "ignored",
+      "type": "submit"
+    },
+    {
+      "case_id": "EMP-REQ-01",
+      "date": "2027-01-05",
+      "effects": [
+        "task_completed:hr-record"
+      ],
+      "event_id": "ON-02",
+      "result": "accepted",
+      "type": "complete_task"
+    },
+    {
+      "case_id": "EMP-REQ-01",
+      "code": "UNAUTHORIZED_ACTOR",
+      "date": "2027-01-06",
+      "event_id": "ON-03",
+      "result": "rejected",
+      "type": "complete_task"
+    },
+    {
+      "case_id": "EMP-REQ-01",
+      "date": "2027-01-11",
+      "effects": [
+        "reminder:it-access",
+        "escalation:it-access",
+        "reminder:ops-orientation"
+      ],
+      "event_id": "ON-04",
+      "result": "accepted",
+      "type": "tick"
+    },
+    {
+      "case_id": "EMP-REQ-01",
+      "date": "2027-01-12",
+      "effects": [
+        "escalation:ops-orientation"
+      ],
+      "event_id": "ON-05",
+      "result": "accepted",
+      "type": "tick"
+    },
+    {
+      "case_id": "EMP-REQ-01",
+      "date": "2027-01-12",
+      "effects": [
+        "task_completed:it-access"
+      ],
+      "event_id": "ON-06",
+      "result": "accepted",
+      "type": "complete_task"
+    },
+    {
+      "case_id": "EMP-REQ-01",
+      "date": "2027-01-12",
+      "effects": [
+        "task_completed:ops-orientation",
+        "onboarding_completed"
+      ],
+      "event_id": "ON-07",
+      "result": "accepted",
+      "type": "complete_task"
+    }
+  ],
+  "state": {
+    "cases": {
+      "EMP-REQ-01": {
+        "department": "operations",
+        "employee_id": "EMP-101",
+        "start_date": "2027-01-08",
+        "status": "complete",
+        "tasks": {
+          "hr-record": {
+            "completed_date": "2027-01-05",
+            "due_date": "2027-01-06",
+            "escalated": false,
+            "owner": "hr-team",
+            "reminded": false,
+            "status": "complete"
+          },
+          "it-access": {
+            "completed_date": "2027-01-12",
+            "due_date": "2027-01-08",
+            "escalated": true,
+            "owner": "it-team",
+            "reminded": true,
+            "status": "complete"
+          },
+          "ops-orientation": {
+            "completed_date": "2027-01-12",
+            "due_date": "2027-01-09",
+            "escalated": true,
+            "owner": "ops-manager",
+            "reminded": true,
+            "status": "complete"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "audit": [
+    {
+      "case_id": "DOC-101",
+      "date": "2027-01-04",
+      "effects": [
+        "review_requested:document-reviewer"
+      ],
+      "event_id": "DR-01",
+      "result": "accepted",
+      "type": "submit"
+    },
+    {
+      "case_id": "DOC-101",
+      "code": "DUPLICATE_EVENT",
+      "date": "2027-01-04",
+      "event_id": "DR-01",
+      "result": "ignored",
+      "type": "submit"
+    },
+    {
+      "case_id": "DOC-101",
+      "date": "2027-01-05",
+      "effects": [
+        "review_requested:compliance-reviewer"
+      ],
+      "event_id": "DR-02",
+      "result": "accepted",
+      "type": "decide"
+    },
+    {
+      "case_id": "DOC-101",
+      "date": "2027-01-06",
+      "effects": [
+        "review_requested:document-reviewer"
+      ],
+      "event_id": "DR-03",
+      "result": "accepted",
+      "type": "submit"
+    },
+    {
+      "case_id": "DOC-101",
+      "code": "STALE_VERSION",
+      "date": "2027-01-07",
+      "event_id": "DR-04",
+      "result": "rejected",
+      "type": "decide"
+    },
+    {
+      "case_id": "DOC-101",
+      "date": "2027-01-07",
+      "effects": [
+        "review_requested:compliance-reviewer"
+      ],
+      "event_id": "DR-05",
+      "result": "accepted",
+      "type": "decide"
+    },
+    {
+      "case_id": "DOC-101",
+      "date": "2027-01-08",
+      "effects": [
+        "document_approved"
+      ],
+      "event_id": "DR-06",
+      "result": "accepted",
+      "type": "decide"
+    },
+    {
+      "case_id": "DOC-101",
+      "date": "2027-02-01",
+      "effects": [
+        "renewal_reminder"
+      ],
+      "event_id": "DR-07",
+      "result": "accepted",
+      "type": "tick"
+    },
+    {
+      "case_id": "DOC-101",
+      "date": "2027-02-02",
+      "effects": [],
+      "event_id": "DR-08",
+      "result": "accepted",
+      "type": "tick"
+    },
+    {
+      "case_id": "DOC-101",
+      "date": "2027-03-01",
+      "effects": [
+        "document_expired_manual_review"
+      ],
+      "event_id": "DR-09",
+      "result": "accepted",
+      "type": "tick"
+    }
+  ],
+  "state": {
+    "cases": {
+      "DOC-101": {
+        "category": "policy",
+        "expiry_date": "2027-03-01",
+        "history": [
+          {
+            "actor": "document-reviewer",
+            "date": "2027-01-07",
+            "decision": "approve"
+          },
+          {
+            "actor": "compliance-reviewer",
+            "date": "2027-01-08",
+            "decision": "approve"
+          }
+        ],
+        "owner": "doc-owner",
+        "previous_versions": [
+          {
+            "category": "policy",
+            "expiry_date": "2027-03-01",
+            "history": [
+              {
+                "actor": "document-reviewer",
+                "date": "2027-01-05",
+                "decision": "approve"
+              }
+            ],
+            "owner": "doc-owner",
+            "renewal_reminded": false,
+            "stage_index": 1,
+            "stages": [
+              "document-reviewer",
+              "compliance-reviewer"
+            ],
+            "status": "in_review",
+            "version": 1
+          }
+        ],
+        "renewal_reminded": true,
+        "stage_index": 2,
+        "stages": [
+          "document-reviewer",
+          "compliance-reviewer"
+        ],
+        "status": "expired",
+        "version": 2
+      }
+    }
+  }
+}

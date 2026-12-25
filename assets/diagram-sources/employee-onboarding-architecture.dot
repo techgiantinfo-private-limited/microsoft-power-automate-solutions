@@ -1,0 +1,29 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#f4f8fc", pad="0.30", nodesep="0.42", ranksep="0.66", splines=polyline, fontname="DejaVu Sans", fontsize=20, labelloc=t, labeljust=l, dpi=135];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#bed4eb", fillcolor="#ffffff", fontcolor="#112c49", margin="0.22,0.14", penwidth=1.2];
+edge [color="#527496", fontcolor="#335573", fontname="DejaVu Sans", fontsize=10, arrowsize=0.7, penwidth=1.2];
+
+graph [label="TECHGIANTINFO  |  Employee onboarding
+Conceptual cloud-flow design"];
+trigger [label="SharePoint request
+New employee + start date",fillcolor="#e5efff"];
+validate [label="Validate employee ID,
+department and start date",fillcolor="#07599b",color="#07599b",fontcolor="white"];
+tasks [label="Create checklist
+HR + IT + department"];
+progress [label="Authorized task
+completion updates"];
+closed [label="Complete onboarding
+when all tasks complete",fillcolor="#e4f7f6"];
+tick [label="Scheduled check
+Pending task due dates"];
+notice [label="Reminder / escalation
+Once per task",fillcolor="#fff1d8"];
+review [label="Exception queue
+No checklist created",fillcolor="#fde8e7"];
+trigger -> validate;
+validate -> tasks [label="Valid"];
+validate -> review [label="Invalid"];
+tasks -> progress -> closed;
+tasks -> tick -> notice;
+}

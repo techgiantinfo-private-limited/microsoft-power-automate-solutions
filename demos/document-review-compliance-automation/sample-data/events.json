@@ -1,0 +1,103 @@
+[
+  {
+    "event_id": "DR-01",
+    "type": "submit",
+    "case_id": "DOC-101",
+    "date": "2027-01-04",
+    "payload": {
+      "version": 1,
+      "category": "policy",
+      "owner": "doc-owner",
+      "expiry_date": "2027-03-01"
+    }
+  },
+  {
+    "event_id": "DR-01",
+    "type": "submit",
+    "case_id": "DOC-101",
+    "date": "2027-01-04",
+    "payload": {
+      "version": 1,
+      "category": "policy",
+      "owner": "doc-owner",
+      "expiry_date": "2027-03-01"
+    }
+  },
+  {
+    "event_id": "DR-02",
+    "type": "decide",
+    "case_id": "DOC-101",
+    "date": "2027-01-05",
+    "payload": {
+      "version": 1,
+      "actor": "document-reviewer",
+      "decision": "approve"
+    }
+  },
+  {
+    "event_id": "DR-03",
+    "type": "submit",
+    "case_id": "DOC-101",
+    "date": "2027-01-06",
+    "payload": {
+      "version": 2,
+      "category": "policy",
+      "owner": "doc-owner",
+      "expiry_date": "2027-03-01"
+    }
+  },
+  {
+    "event_id": "DR-04",
+    "type": "decide",
+    "case_id": "DOC-101",
+    "date": "2027-01-07",
+    "payload": {
+      "version": 1,
+      "actor": "compliance-reviewer",
+      "decision": "approve"
+    }
+  },
+  {
+    "event_id": "DR-05",
+    "type": "decide",
+    "case_id": "DOC-101",
+    "date": "2027-01-07",
+    "payload": {
+      "version": 2,
+      "actor": "document-reviewer",
+      "decision": "approve"
+    }
+  },
+  {
+    "event_id": "DR-06",
+    "type": "decide",
+    "case_id": "DOC-101",
+    "date": "2027-01-08",
+    "payload": {
+      "version": 2,
+      "actor": "compliance-reviewer",
+      "decision": "approve"
+    }
+  },
+  {
+    "event_id": "DR-07",
+    "type": "tick",
+    "case_id": "DOC-101",
+    "date": "2027-02-01",
+    "payload": {}
+  },
+  {
+    "event_id": "DR-08",
+    "type": "tick",
+    "case_id": "DOC-101",
+    "date": "2027-02-02",
+    "payload": {}
+  },
+  {
+    "event_id": "DR-09",
+    "type": "tick",
+    "case_id": "DOC-101",
+    "date": "2027-03-01",
+    "payload": {}
+  }
+]

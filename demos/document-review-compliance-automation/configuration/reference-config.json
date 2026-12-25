@@ -1,0 +1,12 @@
+{
+  "category_reviewers": {
+    "policy": [
+      "document-reviewer",
+      "compliance-reviewer"
+    ],
+    "procedure": [
+      "document-reviewer"
+    ]
+  },
+  "renewal_notice_days": 30
+}

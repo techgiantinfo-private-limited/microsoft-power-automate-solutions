@@ -1,0 +1,31 @@
+{
+  "common_tasks": [
+    {
+      "id": "hr-record",
+      "owner": "hr-team",
+      "offset_days": -2
+    },
+    {
+      "id": "it-access",
+      "owner": "it-team",
+      "offset_days": 0
+    }
+  ],
+  "department_tasks": {
+    "operations": [
+      {
+        "id": "ops-orientation",
+        "owner": "ops-manager",
+        "offset_days": 1
+      }
+    ],
+    "finance": [
+      {
+        "id": "finance-orientation",
+        "owner": "finance-manager",
+        "offset_days": 1
+      }
+    ]
+  },
+  "escalation_after_days": 3
+}

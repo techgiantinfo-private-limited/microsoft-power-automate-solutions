@@ -1,0 +1,15 @@
+{
+  "currency": "USD",
+  "budget_cents": {
+    "operations": 900000,
+    "finance": 500000
+  },
+  "department_approvers": {
+    "operations": "ops-manager",
+    "finance": "finance-manager"
+  },
+  "finance_threshold_cents": 100000,
+  "executive_threshold_cents": 500000,
+  "finance_approver": "finance-controller",
+  "executive_approver": "executive-reviewer"
+}

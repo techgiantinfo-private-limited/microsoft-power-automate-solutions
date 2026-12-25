@@ -1,0 +1,78 @@
+[
+  {
+    "event_id": "ON-01",
+    "type": "submit",
+    "case_id": "EMP-REQ-01",
+    "date": "2027-01-04",
+    "payload": {
+      "employee_id": "EMP-101",
+      "department": "operations",
+      "start_date": "2027-01-08"
+    }
+  },
+  {
+    "event_id": "ON-01",
+    "type": "submit",
+    "case_id": "EMP-REQ-01",
+    "date": "2027-01-04",
+    "payload": {
+      "employee_id": "EMP-101",
+      "department": "operations",
+      "start_date": "2027-01-08"
+    }
+  },
+  {
+    "event_id": "ON-02",
+    "type": "complete_task",
+    "case_id": "EMP-REQ-01",
+    "date": "2027-01-05",
+    "payload": {
+      "task_id": "hr-record",
+      "actor": "hr-team"
+    }
+  },
+  {
+    "event_id": "ON-03",
+    "type": "complete_task",
+    "case_id": "EMP-REQ-01",
+    "date": "2027-01-06",
+    "payload": {
+      "task_id": "it-access",
+      "actor": "unknown-user"
+    }
+  },
+  {
+    "event_id": "ON-04",
+    "type": "tick",
+    "case_id": "EMP-REQ-01",
+    "date": "2027-01-11",
+    "payload": {}
+  },
+  {
+    "event_id": "ON-05",
+    "type": "tick",
+    "case_id": "EMP-REQ-01",
+    "date": "2027-01-12",
+    "payload": {}
+  },
+  {
+    "event_id": "ON-06",
+    "type": "complete_task",
+    "case_id": "EMP-REQ-01",
+    "date": "2027-01-12",
+    "payload": {
+      "task_id": "it-access",
+      "actor": "it-team"
+    }
+  },
+  {
+    "event_id": "ON-07",
+    "type": "complete_task",
+    "case_id": "EMP-REQ-01",
+    "date": "2027-01-12",
+    "payload": {
+      "task_id": "ops-orientation",
+      "actor": "ops-manager"
+    }
+  }
+]

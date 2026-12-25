@@ -1,0 +1,29 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#f4f8fc", pad="0.30", nodesep="0.42", ranksep="0.66", splines=polyline, fontname="DejaVu Sans", fontsize=20, labelloc=t, labeljust=l, dpi=135];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#bed4eb", fillcolor="#ffffff", fontcolor="#112c49", margin="0.22,0.14", penwidth=1.2];
+edge [color="#527496", fontcolor="#335573", fontname="DejaVu Sans", fontsize=10, arrowsize=0.7, penwidth=1.2];
+
+graph [label="TECHGIANTINFO  |  Procurement and purchase requests
+Conceptual cloud-flow design"];
+request [label="Purchase request
+Department + amount",fillcolor="#e5efff"];
+validate [label="Validate amount, currency,
+budget and approvers",fillcolor="#07599b",color="#07599b",fontcolor="white"];
+manager [label="Department approval
+then finance / executive
+when thresholds apply"];
+budget [label="Recheck and reserve
+budget atomically"];
+approved [label="Approved request
+Procurement handoff",fillcolor="#e4f7f6"];
+rejected [label="Rejected or invalid
+No reservation",fillcolor="#fde8e7"];
+manual [label="Budget conflict
+Manual review",fillcolor="#fff1d8"];
+request -> validate; validate -> manager [label="Valid"];
+validate -> rejected [label="Invalid"];
+manager -> rejected [label="Reject"];
+manager -> budget [label="All approve"];
+budget -> approved [label="Funds available"];
+budget -> manual [label="Insufficient funds"];
+}

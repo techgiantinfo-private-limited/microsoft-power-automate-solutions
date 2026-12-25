@@ -1,0 +1,27 @@
+digraph G {
+graph [rankdir=TB, bgcolor="#f4f8fc", pad="0.30", nodesep="0.42", ranksep="0.66", splines=polyline, fontname="DejaVu Sans", fontsize=20, labelloc=t, labeljust=l, dpi=135];
+node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=12, color="#bed4eb", fillcolor="#ffffff", fontcolor="#112c49", margin="0.22,0.14", penwidth=1.2];
+edge [color="#527496", fontcolor="#335573", fontname="DejaVu Sans", fontsize=10, arrowsize=0.7, penwidth=1.2];
+
+graph [label="TECHGIANTINFO  |  Cloud workflow architecture
+Conceptual Microsoft Power Automate solution"];
+inputs [label="Business request
+or scheduled event", fillcolor="#e5efff"];
+engine [label="Power Automate Cloud
+Trigger + validation + routing", fillcolor="#07599b", color="#07599b", fontcolor="white"];
+onboard [label="Employee onboarding
+HR + IT tasks"];
+purchase [label="Procurement
+Sequential approval + budget"];
+document [label="Document review
+Version + renewal checks"];
+state [label="Business records
+SharePoint / durable state", fillcolor="#e4f7f6"];
+notify [label="Notifications + audit
+Outlook / review queue", fillcolor="#e4f7f6"];
+inputs -> engine;
+engine -> onboard; engine -> purchase; engine -> document;
+{rank=same; onboard; purchase; document;}
+onboard -> state; purchase -> state; document -> state;
+state -> notify;
+}
